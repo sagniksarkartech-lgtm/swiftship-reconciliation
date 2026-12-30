@@ -3,7 +3,7 @@
 An automated shipment reconciliation pipeline and interactive Streamlit dashboard built with **Python, SQLite, Pandas, and Streamlit**. It identifies SLA breaches, billing overcharges, duplicate invoices, and stalled shipments—complete with database-verified dispute emails, self-service quarantine repair, and a persistent audit trail.
 
 ## Live Demo & Walkthrough
-- **Live App:** `[Paste your Streamlit Cloud URL here after deploying]`
+- **Live App:** `https://swiftship-reconciliation-itxmfrrqiwjzqmxymura4s.streamlit.app/`
 - **Video Walkthrough:** `[Paste your Loom / YouTube Unlisted link here if recorded]`
 
 ## Key Features
