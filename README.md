@@ -4,7 +4,7 @@ An automated shipment reconciliation pipeline and interactive Streamlit dashboar
 
 ## Live Demo & Walkthrough
 - **Live App:** `https://swiftship-reconciliation-itxmfrrqiwjzqmxymura4s.streamlit.app/`
-- **Video Walkthrough:** `[Paste your Loom / YouTube Unlisted link here if recorded]`
+- **Video Walkthrough:** `https://youtu.be/0-vD8x_bJEk`
 
 ## Key Features
 - **Idempotent Ingestion (`ingest.py`):** Safely loads messy CSV/JSON feeds with currency normalization (EUR/INR → USD) and zero duplicate rows on re-run.
